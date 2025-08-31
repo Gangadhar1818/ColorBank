@@ -4,7 +4,7 @@ function bgcolor(color){
     area.style.backgroundColor=color;
 }
 function tcolor(color){
-    area.style.color=color1;
+    area.style.color=color;
 }
 function fontF(text){
     area.style.fontFamily=text;
@@ -16,4 +16,5 @@ function bgimage(img)
     area.style.backgroundRepeat='no-repeat';
     area.style.backgroundPosition='center';
 }
+
 /*document.getElementById('area').style.backgroundImage=`URL("${img}")`; */
