@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StyleMe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <script src="script.js"></script>
+   <div id="parent">
+      <div id="child1" style="display: flex;align-items: center;justify-content: center;">
+        <h2 id="head">Design Bank</h1>
+          <br>
+      </div>
+      <div id="child2">
+           <div id="area" contenteditable="true">write a text...
+           </div>
+      </div>
+      <div id="child3">
+               <button id="btn">Download</button>
+      </div>
+      <div id="child4">
+             <div id="bgcolor">
+               <div style="display: flex;align-items: center;justify-content: center;background-color: orange;">
+               <h2 style="background-color: orange;">Background Color</h2>
+               </div>
+               <hr style="border: 1px solid black;">
+               <div style="display: flex;justify-content: center;justify-content: space-evenly;margin-top: 10px;flex-wrap: wrap;row-gap: 5px;">
+                <button onclick="bgcolor('white')" style="background-color: white;border-radius: 50%;border: none;height: 40px;width: 40px;cursor: pointer;"></button>
+                <button onclick="bgcolor('black')" style="background-color: black;border-radius: 50%;border: none;height: 40px;width: 40px;cursor: pointer;"></button>  
+                <button onclick="bgcolor('red')" style="background-color: red;border-radius: 50%;border: none;height: 40px;width: 40px;cursor: pointer;"></button>
+                <button onclick="bgcolor('green')" style="background-color: green;border-radius: 50%;border: none;height: 40px;width: 40px;cursor: pointer;"></button>
+                <button onclick="bgcolor('skyblue')" style="background-color: skyblue;border-radius: 50%;border: none;height: 40px;width: 40px;cursor: pointer;"></button>
+                <button onclick="bgcolor('orange')" style="background-color: orange;border-radius: 50%;border: none;height: 40px;width: 40px;cursor: pointer;"></button>
+                <button onclick="bgcolor('blueviolet')" style="background-color: blueviolet;border-radius: 50%;border: none;height: 40px;width: 40px;cursor: pointer;"></button>
+                <button onclick="bgcolor('brown')" style="background-color:brown;border-radius: 50%;border: none;height: 40px;width: 40px;cursor: pointer;"></button>
+                <button onclick="bgcolor('chartreuse')" style="background-color:chartreuse;border-radius: 50%;border: none;height: 40px;width: 40px;cursor: pointer;"></button>
+                <button onclick="bgcolor('crimson')" style="background-color:crimson;border-radius: 50%;border: none;height: 40px;width: 40px;cursor: pointer;"></button>
+                <button onclick="bgcolor('fuchsia')" style="background-color:fuchsia;border-radius: 50%;border: none;height: 40px;width: 40px;cursor: pointer;"></button>
+                <button onclick="bgcolor('darkkhaki')" style="background-color:darkkhaki;border-radius: 50%;border: none;height: 40px;width: 40px;cursor: pointer;"></button>
+                <button onclick="bgcolor('gold')" style="background-color:gold;border-radius: 50%;border: none;height: 40px;width: 40px;cursor: pointer;"></button>
+                <button onclick="bgcolor('gray')" style="background-color:gray;border-radius: 50%;border: none;height: 40px;width: 40px;cursor: pointer;"></button>
+                <button onclick="bgcolor('maroon')" style="background-color:maroon;border-radius: 50%;border: none;height: 40px;width: 40px;cursor: pointer;"></button>
+                <input type="color" id="input" oninput="bgcolor(event.target.value)">
+                </div>
+             </div>
+             <div id="textc">
+               <div style="display: flex;align-items: center;justify-content: center;background-color: orange;">
+               <h2 style="background-color: orange;">Text Color</h2>
+               </div>
+               <hr style="border: 1px solid black;">
+               <div style="display: flex;justify-content: center;justify-content: space-evenly;margin-top: 10px;flex-wrap: wrap;row-gap: 5px;">
+                <button onclick="tcolor('white')" style="background-color: white;border-radius: 50%;border: none;height: 40px;width: 40px;cursor: pointer;"></button>
+                <button onclick="tcolor('black')" style="background-color: black;border-radius: 50%;border: none;height: 40px;width: 40px;cursor: pointer;"></button>  
+                <button onclick="tcolor('red')" style="background-color: red;border-radius: 50%;border: none;height: 40px;width: 40px;cursor: pointer;"></button>
+                <button onclick="tcolor('green')" style="background-color: green;border-radius: 50%;border: none;height: 40px;width: 40px;cursor: pointer;"></button>
+                <button onclick="tcolor('skyblue')" style="background-color: skyblue;border-radius: 50%;border: none;height: 40px;width: 40px;cursor: pointer;"></button>
+                <button onclick="tcolor('orange')" style="background-color: orange;border-radius: 50%;border: none;height: 40px;width: 40px;cursor: pointer;"></button>
+                <button onclick="tcolor('blueviolet')" style="background-color: blueviolet;border-radius: 50%;border: none;height: 40px;width: 40px;cursor: pointer;"></button>
+                <button onclick="tcolor('brown')" style="background-color:brown;border-radius: 50%;border: none;height: 40px;width: 40px;cursor: pointer;"></button>
+                <button onclick="tcolor('chartreuse')" style="background-color:chartreuse;border-radius: 50%;border: none;height: 40px;width: 40px;cursor: pointer;"></button>
+                <button onclick="tcolor('crimson')" style="background-color:crimson;border-radius: 50%;border: none;height: 40px;width: 40px;cursor: pointer;"></button>
+                <button onclick="tcolor('fuchsia')" style="background-color:fuchsia;border-radius: 50%;border: none;height: 40px;width: 40px;cursor: pointer;"></button>
+                <button onclick="tcolor('darkkhaki')" style="background-color:darkkhaki;border-radius: 50%;border: none;height: 40px;width: 40px;cursor: pointer;"></button>
+                <button onclick="tcolor('gold')" style="background-color:gold;border-radius: 50%;border: none;height: 40px;width: 40px;cursor: pointer;"></button>
+                <button onclick="tcolor('gray')" style="background-color:gray;border-radius: 50%;border: none;height: 40px;width: 40px;cursor: pointer;"></button>
+                <button onclick="tcolor('maroon')" style="background-color:maroon;border-radius: 50%;border: none;height: 40px;width: 40px;cursor: pointer;"></button>
+                <input type="color" id="input" oninput="tcolor(event.target.value)">
+                </div>
+             </div>
+             <div id="bgimg">
+               <div style="display: flex;align-items: center;justify-content: center;background-color: orange;">
+               <h2 style="background-color: orange;">Background Image</h2>
+               </div>
+               <hr style="border: 1px solid black;">
+               <div style="display: flex;justify-content: center;justify-content: space-evenly;margin-top: 10px;flex-wrap: wrap;row-gap: 5px;">
+                   <img src="img1.jpg" style="height:60px;width: 80px;cursor: pointer;" onclick="bgimage('img1.jpg')">
+                   <img src="img2.jpeg" style="height:60px;width: 80px;cursor: pointer;" onclick="bgimage('img2.jpeg')">
+                   <img src="img3.webp" style="height:60px;width: 80px;cursor: pointer;" onclick="bgimage('img3.webp')">
+                   <img src="img4.jpg" style="height:60px;width: 80px;cursor: pointer;" onclick="bgimage('img4.jpg')">
+                   <img src="img5.webp" style="height:60px;width: 80px;cursor: pointer;" onclick="bgimage('img5.webp')">
+                   <img src="img6.jpeg" style="height:60px;width: 80px;cursor: pointer;" onclick="bgimage('img6.jpeg')">
+               </div>
+             </div>
+             <div id="fontFamily">
+               <div style="display: flex;align-items: center;justify-content: center;background-color: orange;">
+               <h2 style="background-color: orange;">Font Style</h2>
+               </div>
+               <hr style="border: 1px solid black;">
+               <div style="display: flex;justify-content: center;justify-content:space-evenly;margin-top: 10px;flex-wrap: wrap;row-gap: 5px;">
+                    <p onclick="fontF('courier')" style="font-family: courier;cursor: pointer;">Text Style</p>
+                    <p onclick="fontF('verdana')" style="font-family: verdana;cursor: pointer;">Text Style</p>
+                    <p onclick="fontF('cursive')" style="font-family:cursive;cursor: pointer;">Text Style</p>
+                    <p onclick="fontF('lucida sans')" style="font-family:lucida sans;cursor: pointer;">Text Style</p>
+                    <p onclick="fontF('segoe UI')" style="font-family:segoe UI;cursor: pointer;">Text Style</p>
+                    <p onclick="fontF('Arial')" style="font-family:Arial;cursor: pointer;">Text Style</p>
+                    <p onclick="fontF('Georgia')" style="font-family:Georgia;cursor: pointer;">Text Style</p>
+                    <p onclick="fontF('monospace')" style="font-family:monospace;cursor: pointer;">Text Style</p>
+                    <p onclick="fontF('fantasy')" style="font-family:fantasy;cursor: pointer;">Text Style</p>
+                    <p onclick="fontF('Trebuchet MS')" style="font-family:Trebuchet MS;cursor: pointer;">Text Style</p>
+                    <p onclick="fontF('Segoe UI')" style="font-family:Segoe UI;cursor: pointer;">Text Style</p>
+                    <p onclick="fontF('cambria')" style="font-family:cambria;cursor: pointer;">Text Style</p>
+               </div>
+             </div>
+      </div>
+   </div>
+   <br>
+</body>
+</html>

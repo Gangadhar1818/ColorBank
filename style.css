@@ -1,0 +1,64 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    background-image: url("back1.jpg");
+    background-attachment: fixed;
+}
+#parent{
+    flex-direction: column;
+    display: flex;
+    align-items: center;
+    row-gap: 15px;
+    flex-wrap: wrap;
+}
+#child4{
+    display: flex;
+    column-gap: 25px;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    row-gap: 10px;
+}
+#head{
+    font-size: 45px;
+    background: linear-gradient(orange,red);
+    color: transparent;
+    background-clip: text;
+    font-family: algerian;
+}
+#area{
+    height: 300px;
+    width: 300px;
+    border: 2px solid black;
+    font-size: 30px;
+    border-radius: 5px;
+    box-shadow: 3px 3px 10px black;
+    overflow-y:hidden;
+    background-color: white;
+}
+#btn{
+    font-size: 25px;
+    width:150px;
+    height: 33px;
+    background-color: red;
+    color: white;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+#bgcolor,#textc,#bgimg,#fontFamily{
+    height: 250px;
+    width: 220px;
+    border: 2px solid black;
+}
+#input{
+    height: 50px;
+    width: 100px;
+    cursor: pointer;
+}
+p{
+    font-size: 20px;
+}
